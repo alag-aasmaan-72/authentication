@@ -36,7 +36,7 @@ const Verifyemail = () => {
       const otp_array =  inputrefs.current.map(e =>e.value) 
       const otp = otp_array.join("") 
 
-      const {data} = await axios.post('http://localhost:4000' +'/api/auth/verify-account' , {otp})  
+      const {data} = await axios.post('https://authentication-backend-mifl.onrender.com' +'/api/auth/verify-account' , {otp})  
 
       if(data.success){
         toast.success(data.message)  
