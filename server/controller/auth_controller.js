@@ -46,7 +46,7 @@ export const register = async (req , res)=>{
 
 
         const mailoptions = {
-            from: "arxmnk2143@gmail.com, 
+            from: "arxmnk2143@gmail.com", 
             to:email , 
             subject: 'welcome to great stack' , 
             text:`welcome to vybe website.Your account has been created with email id : ${email}` 
@@ -168,7 +168,7 @@ export const send_verify_otp = async (req , res) => {
        await user.save()
 
          const mailoptions = {
-            from: process.env.SENDER_EMAIL , 
+            from: "arxmnk2143@gmail.com" , 
             to: user.email , 
             subject: 'welcome to great stack' , 
             html:EMAIL_VERIFY_TEMPLATE.replace("{{otp}}", otp).replace("{{email}}",user.email)
@@ -275,7 +275,7 @@ export const send_reset_otp = async(req , res) =>{
 
 
         const mailoptions = {
-            from: process.env.SENDER_EMAIL , 
+            from: "arxmnk2143@gmail.com" , 
             to: user.email , 
             subject: 'welcome to great stack' , 
             html:PASSWORD_RESET_TEMPLATE.replace("{{otp}}", otp).replace("{{email}}",user.email)
