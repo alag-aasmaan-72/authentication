@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+* {
+    font-family: "Playwrite BR Guides", cursive !important;
+}
