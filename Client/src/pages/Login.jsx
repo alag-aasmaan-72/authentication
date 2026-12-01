@@ -25,7 +25,7 @@ const Login = () => {
       e.preventDefault()  
       axios.defaults.withCredentials = true 
       if(state ==='signup'){
-       const {data} =  await axios.post('http://localhost:4000'+'/api/auth/register' , {name , email,password} , )
+       const {data} =  await axios.post('https://authentication-backend-mifl.onrender.com'+'/api/auth/register' , {name , email,password} , )
        if(data.success){
         toast.success(data.message);  // Green success notification
        
@@ -41,7 +41,7 @@ const Login = () => {
 
       }else{
 
-         const {data} =  await axios.post( 'http://localhost:4000'+'/api/auth/login' , {email,password})
+         const {data} =  await axios.post( 'https://authentication-backend-mifl.onrender.com'+'/api/auth/login' , {email,password})
        if(data.success){
         set_isLoggedin(true) 
        get_user_data1()
