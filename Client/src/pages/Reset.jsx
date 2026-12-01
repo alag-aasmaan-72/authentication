@@ -35,7 +35,7 @@ const Reset = () => {
       const on_submit_emial = async(e)=>{
         e.preventDefault()
         try {
-          const {data} = await axios.post('http://localhost:4000' +'/api/auth/send-reset-otp' , {email})  
+          const {data} = await axios.post('https://authentication-backend-mifl.onrender.com' +'/api/auth/send-reset-otp' , {email})  
           if(data.success){
             set_is_email_sent(true)
             toast.success(data.message)
@@ -66,7 +66,7 @@ const Reset = () => {
       const on_sumbit_new_password = async(e)=>{
         e.preventDefault() 
         try {
-          const {data} = await axios.post('http://localhost:4000' +'/api/auth/reset-password' , {email , otp , new_password}) 
+          const {data} = await axios.post('https://authentication-backend-mifl.onrender.com'+'/api/auth/reset-password' , {email , otp , new_password}) 
 
           if(data.success){
             toast.success(data.message) 
