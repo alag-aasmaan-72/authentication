@@ -13,7 +13,7 @@ const app = express() ;
 
 const port = 4000 ; 
 connectDB()
-const allowedOrigins = ['http://localhost:5173']
+const allowedOrigins = ['https://authentication-frontend-0fep.onrender.com']
 
 
 app.use(express.json()) 
