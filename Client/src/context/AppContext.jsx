@@ -16,7 +16,7 @@ export const AppContextProvider = (props)=>{
     const get_auth_state = async()=>{
 
        try {
-        const {data} =  await axios.get('http://localhost:4000'+'/api/auth/is-auth') 
+        const {data} =  await axios.get('https://authentication-backend-mifl.onrender.com'+'/api/auth/is-auth') 
 
         if(data.success){
 
@@ -40,7 +40,7 @@ export const AppContextProvider = (props)=>{
             console.log("send")
 
         try {
-         const {data } = await axios.get('http://localhost:4000'+'/api/auth/data',{}) 
+         const {data } = await axios.get('https://authentication-backend-mifl.onrender.com'+'/api/auth/data',{}) 
          console.log(data)
         data.success ? setUserdata(data.userdata) : toast.error(data.message)
             
