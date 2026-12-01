@@ -56,6 +56,8 @@ export const register = async (req , res)=>{
 
         const info = await transporter.sendMail(mailoptions) 
 
+        console.log("EMAIL CONTROLLER CALLED3");
+
 
 
 
