@@ -44,7 +44,7 @@ export const register = async (req , res)=>{
             maxAge : 7*24*60*60*1000 
         }) 
 
-
+         console.log("EMAIL CONTROLLER CALLED1");
         const mailoptions = {
             from: "arxmnk2143@gmail.com", 
             to:email , 
@@ -52,7 +52,7 @@ export const register = async (req , res)=>{
             text:`welcome to vybe website.Your account has been created with email id : ${email}` 
         }
 
-        console.log("EMAIL CONTROLLER CALLED");
+        console.log("EMAIL CONTROLLER CALLED2");
 
         const info = await transporter.sendMail(mailoptions) 
 
