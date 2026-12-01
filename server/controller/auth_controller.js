@@ -46,7 +46,7 @@ export const register = async (req , res)=>{
 
 
         const mailoptions = {
-            from: arxmnk2143@gmail.com, 
+            from: "arxmnk2143@gmail.com, 
             to:email , 
             subject: 'welcome to great stack' , 
             text:`welcome to vybe website.Your account has been created with email id : ${email}` 
