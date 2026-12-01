@@ -16,7 +16,7 @@ const Realbar = () => {
   try {
     axios.defaults.withCredentials = true 
 
-    const {data } = await axios.post(' http://localhost:4000'+'/api/auth/logout')
+    const {data } = await axios.post('https://authentication-backend-mifl.onrender.com'+'/api/auth/logout')
 
     if(data.success) {
       set_isLoggedin(false) 
@@ -35,7 +35,7 @@ const Realbar = () => {
  const sendverification_otp = async ()=>{
    axios.defaults.withCredentials = true 
   try {
-      const {data}= await axios.post('http://localhost:4000'+'/api/auth/send-verify-otp')
+      const {data}= await axios.post('https://authentication-backend-mifl.onrender.com'+'/api/auth/send-verify-otp')
       if(data.success) { 
         navigate('/email-verify')
         toast.success(data.message)
