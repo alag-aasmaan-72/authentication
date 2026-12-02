@@ -2,6 +2,12 @@
 
 A full-stack authentication app built with React, Express, and MongoDB. It includes account registration, login, email verification, and password recovery using one-time passwords sent by email.
 
+## Live Demo
+
+Try the application here: **[Authentication – Live Demo](https://authentication-frontend-0fep.onrender.com/)**
+
+Feel free to create an account and test the authentication flow.
+
 ## Features
 
 - Create an account and sign in with an email and password
